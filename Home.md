@@ -1,1 +1,1 @@
-# Welcome to the logica wiki!
+# Welcome to the Logica wiki!
