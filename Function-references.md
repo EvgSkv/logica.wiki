@@ -8,4 +8,4 @@ For example:
 
 If call `AssembleRecord(["country" -> "Canada", "capital" -> "Ottawa"])` results in record `{country: "Canada", capital: "Ottawa"}`.
 
-Try it: [PLAYGROUND](tinyurl.com/logica-assemble-record)
+Try it: [PLAYGROUND](https://tinyurl.com/logica-assemble-record)
