@@ -21,7 +21,7 @@ When running on BigQuery Logica supports all built-in BQ functions with simple s
 | `ArgMinK(x -> y, k)`   | A list of length k containing x's corresponding to smallest y's. |
 | `Array= x -> y`        | An array of all y's sorted by corresponding x. |
 | `Avg= x`               | Average over values of x. |
-| `1= x`                 | One (arbitrary) value from what x runs over. |
+| `1= x`                 | One (arbitrary) value from what x runs over. This is useful for left joins. |
 
 ### Built-in String Manipulation Functions
 
