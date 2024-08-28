@@ -1,3 +1,4 @@
+```
 //
 // EBNF to be viewd at
 //    (IPV6) https://www.bottlecaps.de/rr/ui
@@ -154,3 +155,4 @@ functor_record_internal ::=
 //**Comments**: A symbol `#` occurring outside of a string starts a comment that
 //goes to the end of the line. A combination `/*` occurring anywhere outside a string
 //starts a comment that goes to the first occurrence of `/*`.
+```
