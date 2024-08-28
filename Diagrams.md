@@ -15,9 +15,7 @@
 
 
 // Program is a sequence of entries separated by semicolon.
-/* test */
 program ::= /* hello :-) */ program_entry (';' program_entry)* ';'  
-/* ws: explicit */
 
 // Each entry is an import, a rule, or a functor application.
 program_entry ::= import | rule | functor_application
