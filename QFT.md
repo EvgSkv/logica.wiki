@@ -57,7 +57,7 @@ $$
 
 (Map each exponential term to the Gate Operator that produces it acting on input $|x_k\rangle$)
 *   $$e^{2\pi i \frac{x_k}{2}} \rightarrow H_k$$ (Hadamard on qubit $$k$$)
-*   $$e^{2\pi i \frac{x_k}{2^m}} \rightarrow CP_{j \to k}$$ (Phase from qubit $$j$$ acting on $$k$$)
+*   $$e^{2\pi i \frac{x_j}{2^m}} \rightarrow CP_{j \to k}$$ (Phase from qubit $$j$$ acting on $$k$$)
 
 $$
 = \bigotimes_{j=1}^n \left[ \left( \prod_{j=k+1}^n CP_{j \to k} \right) H_k |x_k\rangle \right]
